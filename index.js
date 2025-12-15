@@ -99,3 +99,22 @@
 
 // 6
 
+// function delay(ms){
+//     return new Promise((res)=>{
+//         setTimeout(()=>{
+//             res("hi")
+//         },ms)
+//     })
+// }
+
+// async function a(){
+//     for (let i = 1; i<4;i++){
+//         await delay(500)
+//         console.log(i);
+        
+//     }
+// }
+// a()
+
+// 7
+
